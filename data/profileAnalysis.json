@@ -1,0 +1,56 @@
+{
+  "personality_insights": {
+    "type": "Entrepreneurial",
+    "motivation": "Strong income, leadership, knowledge sharing",
+    "traits": [
+      "Visionary",
+      "Analytical",
+      "Proactive"
+    ],
+    "strengths": [
+      "Strategic thinking",
+      "Problem solving",
+      "Leadership"
+    ],
+    "weaknesses": [
+      "Moderate risk tolerance",
+      "Limited network",
+      "Execution under pressure"
+    ]
+  },
+  "founder_profile": {
+    "experience_level": "Steady",
+    "execution_style": "Independent yet leading",
+    "risk_level": "Moderate",
+    "readiness": "Ready to launch solo",
+    "skill_level_summary": "Proficient in Python and APIs, moderate technical execution",
+    "key_skill_gaps": [
+      "Marketing & sales",
+      "Product management",
+      "Finance & fundraising"
+    ]
+  },
+  "recommended_industries": [
+    "Online services marketplace",
+    "Freelance gig platform",
+    "E‑commerce marketplace",
+    "B2B procurement platform"
+  ],
+  "recommended_problem_spaces": [
+    "Connecting freelancers with local businesses in MENA",
+    "Streamlining procurement for SMEs",
+    "Digital platform for local artisans",
+    "Enhancing gig economy logistics"
+  ],
+  "search_direction": {
+    "keywords": [
+      "Marketplace",
+      "MENA",
+      "Business"
+    ]
+  },
+  "system_flags": {
+    "needs_guidance": true,
+    "should_suggest_learning": true
+  }
+}
